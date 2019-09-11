@@ -1,3 +1,7 @@
+# moneta開発方法（windows）
+
+https://hackmd.io/@gJYLoEk3SIy6W6KbXarreg/Hy8s8CgS4
+
 # moneta開発方法(mac os)
 
 ## 1. Homebrewのインストール
